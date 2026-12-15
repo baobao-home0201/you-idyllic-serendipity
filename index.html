@@ -127,10 +127,7 @@
     <button onclick="addMsg()">留下悄悄话</button>
 
     <div id="list"></div>
-
-    <div class="tip">小提示：现在这个版本，留言只保存在打开它的设备里，还不是大家共同看到的留言墙。</div>
   </div>
-
 <script>
   function getMsgs() {
     return JSON.parse(localStorage.getItem("birthdayMessages") || "[]");
